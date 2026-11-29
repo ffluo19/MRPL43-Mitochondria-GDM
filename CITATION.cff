@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript and the Zenodo release."
+title: "Analysis code for MRPL43 in gestational diabetes mellitus"
+type: software
+authors:
+  - family-names: "ffluo19"
+version: 1.0.0
+date-released: 2026-11-29
+license: GPL-3.0-only
+repository-code: "https://github.com/ffluo19/MRPL43-GDM-multiomics"
+keywords:
+  - gestational diabetes mellitus
+  - MRPL43
+  - Mendelian randomization
+  - SMR
+  - single-cell RNA sequencing

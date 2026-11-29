@@ -1,0 +1,42 @@
+# Downloaded and generated data
+*.gz
+*.vcf
+*.vcf.gz
+*.bed
+*.bim
+*.fam
+*.rds
+*.RData
+*.Rdata
+*.h5
+*.h5ad
+*.ma
+*.txt
+!code/03_two_sample_mr/exposureID.txt
+!code/03_two_sample_mr/interGenes.List.txt
+!code/01_smr/02_run_smr.command.txt
+
+# Analysis outputs
+*.csv
+*.tsv
+*.pdf
+*.png
+*.svg
+*.tiff
+*.log
+!data/manifests/*.tsv
+
+# Local tools and secrets
+tools/
+1000G.EUR/
+.env
+.Renviron
+secrets/
+
+# IDE and OS files
+.Rproj.user/
+.Rhistory
+.RData
+.DS_Store
+Thumbs.db
+desktop.ini
