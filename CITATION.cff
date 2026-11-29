@@ -10,7 +10,7 @@ authors:
 version: 1.0.1
 date-released: 2026-11-29
 license: GPL-3.0-only
-repository-code: "https://github.com/ffluo19/MRPL43-GDM-multiomics"
+repository-code: "https://github.com/ffluo19/MRPL43-Mitochondria-GDM"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24651701"
