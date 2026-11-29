@@ -7,13 +7,13 @@ authors:
     given-names: "Fengfu"
   - family-names: "He"
     given-names: "Dong"
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-11-29
 license: GPL-3.0-only
 repository-code: "https://github.com/ffluo19/MRPL43-GDM-multiomics"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24651219"
+    value: "10.5281/zenodo.24651218"
 keywords:
   - gestational diabetes mellitus
   - MRPL43
