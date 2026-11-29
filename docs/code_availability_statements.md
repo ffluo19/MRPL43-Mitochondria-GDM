@@ -4,7 +4,7 @@
 
 All code used for data processing, statistical analysis, figure generation, and
 virtual gene perturbation is publicly available on GitHub at
-`https://github.com/ffluo19/MRPL43-GDM-multiomics` and is archived on Zenodo
+`https://github.com/ffluo19/MRPL43-Mitochondria-GDM` and is archived on Zenodo
 at `https://doi.org/10.5281/zenodo.24651701`. The repository includes analysis scripts,
 software and dependency information, and instructions for obtaining all public
 input datasets. The FinnGen R12 GWAS summary statistics are available from
@@ -17,7 +17,7 @@ human participant data were generated.
 ## Short PLOS submission-field version
 
 Analysis code is available at
-`https://github.com/ffluo19/MRPL43-GDM-multiomics` and archived at
+`https://github.com/ffluo19/MRPL43-Mitochondria-GDM` and archived at
 `https://doi.org/10.5281/zenodo.24651701`. Source data are available from FinnGen R12, IEU
 OpenGWAS, GEO (`GSE212309`), MitoCarta3.0, and the AstraZeneca PheWAS Portal as
 described in the repository's `docs/data_sources.md`.
