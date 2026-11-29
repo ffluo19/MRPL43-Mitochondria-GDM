@@ -7,7 +7,7 @@ authors:
     given-names: "Fengfu"
   - family-names: "He"
     given-names: "Dong"
-version: 1.0.3
+version: 1.0.2
 date-released: 2026-11-29
 license: GPL-3.0-only
 repository-code: "https://github.com/ffluo19/MRPL43-Mitochondria-GDM"
