@@ -1,6 +1,6 @@
 # Software Versions
 
-The manuscript methods report the following primary versions:
+The reported analyses used the following primary versions:
 
 | Software | Version |
 | --- | --- |

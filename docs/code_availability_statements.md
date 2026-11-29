@@ -1,6 +1,6 @@
 # Code and Data Availability Statements
 
-## Suggested manuscript statement
+## Suggested availability statement
 
 All code used for data processing, statistical analysis, figure generation, and
 virtual gene perturbation is publicly available on GitHub at
