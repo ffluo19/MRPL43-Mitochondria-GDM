@@ -91,12 +91,9 @@ to keep the repository focused on source code.
 ## Data and code availability
 
 All code required to reproduce the analyses is available in this repository and
-is archived on Zenodo. Submission-ready availability statements are maintained
-in
+is archived on Zenodo at https://doi.org/10.5281/zenodo.24651219.
+Submission-ready availability statements are maintained in
 [`docs/code_availability_statements.md`](docs/code_availability_statements.md).
-
-The DOI of the archived release will be added to this README when the final
-release metadata are confirmed.
 
 ## License
 

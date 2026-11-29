@@ -11,6 +11,9 @@ version: 1.0.0
 date-released: 2026-11-29
 license: GPL-3.0-only
 repository-code: "https://github.com/ffluo19/MRPL43-GDM-multiomics"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24651219"
 keywords:
   - gestational diabetes mellitus
   - MRPL43
