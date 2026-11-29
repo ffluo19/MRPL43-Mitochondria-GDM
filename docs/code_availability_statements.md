@@ -5,7 +5,7 @@
 All code used for data processing, statistical analysis, figure generation, and
 virtual gene perturbation is publicly available on GitHub at
 `https://github.com/ffluo19/MRPL43-GDM-multiomics` and is archived on Zenodo
-at `https://doi.org/[ZENODO_DOI]`. The repository includes analysis scripts,
+at `https://doi.org/10.5281/zenodo.24651219`. The repository includes analysis scripts,
 software and dependency information, and instructions for obtaining all public
 input datasets. The FinnGen R12 GWAS summary statistics are available from
 FinnGen. The cis-eQTL summary statistics are available from IEU OpenGWAS. The
@@ -18,12 +18,11 @@ human participant data were generated.
 
 Analysis code is available at
 `https://github.com/ffluo19/MRPL43-GDM-multiomics` and archived at
-`https://doi.org/[ZENODO_DOI]`. Source data are available from FinnGen R12, IEU
+`https://doi.org/10.5281/zenodo.24651219`. Source data are available from FinnGen R12, IEU
 OpenGWAS, GEO (`GSE212309`), MitoCarta3.0, and the AstraZeneca PheWAS Portal as
 described in the repository's `docs/data_sources.md`.
 
-## Before submission
+## Verification
 
-Replace `[ZENODO_DOI]` with the DOI assigned to the GitHub release. The GitHub
-URL, DOI, and repository access settings must be checked from a browser that is
-not signed in to the authors' account.
+The GitHub URL and DOI should be checked from a browser that is not signed in to
+the authors' account before the statement is used in a journal submission.
