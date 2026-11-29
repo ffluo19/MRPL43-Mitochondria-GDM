@@ -91,7 +91,7 @@ to keep the repository focused on source code.
 ## Data and code availability
 
 All code required to reproduce the analyses is available in this repository and
-is archived on Zenodo at https://doi.org/10.5281/zenodo.24651218.
+is archived on Zenodo at https://doi.org/10.5281/zenodo.24651701.
 Submission-ready availability statements are maintained in
 [`docs/code_availability_statements.md`](docs/code_availability_statements.md).
 

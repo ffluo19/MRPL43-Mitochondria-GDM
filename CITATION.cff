@@ -13,7 +13,7 @@ license: GPL-3.0-only
 repository-code: "https://github.com/ffluo19/MRPL43-GDM-multiomics"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24651218"
+    value: "10.5281/zenodo.24651701"
 keywords:
   - gestational diabetes mellitus
   - MRPL43
