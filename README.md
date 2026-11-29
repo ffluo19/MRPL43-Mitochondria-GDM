@@ -1,9 +1,6 @@
-# MRPL43 in Gestational Diabetes Mellitus
+# Genetic epidemiology and single-cell virtual perturbation analysis for *MRPL43* in gestational diabetes mellitus
 
-Analysis code for:
-
-> Mechanistic Study of the Mitochondrial-Related Gene MRPL43 in Gestational
-> Diabetes Mellitus: Based on Genetic Evidence and Virtual Gene Perturbation
+**Code project authors:** Fengfu Luo; Dong He
 
 This repository contains the R and command-line workflows used for SMR,
 colocalization, two-sample Mendelian randomization, PheWAS visualization,
@@ -94,11 +91,12 @@ to keep the repository focused on source code.
 ## Data and code availability
 
 All code required to reproduce the analyses is available in this repository and
-is archived on Zenodo. The exact statements for the manuscript are maintained in
+is archived on Zenodo. Submission-ready availability statements are maintained
+in
 [`docs/code_availability_statements.md`](docs/code_availability_statements.md).
 
-The DOI of the archived release will be added to this README and the manuscript
-statement when the Zenodo record is published.
+The DOI of the archived release will be added to this README when the final
+release metadata are confirmed.
 
 ## License
 
@@ -108,8 +106,8 @@ licenses; see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
 ## Citation
 
-Please cite the associated manuscript and the Zenodo software release. Citation
-metadata are provided in [`CITATION.cff`](CITATION.cff).
+Please cite the Zenodo software release. Citation metadata are provided in
+[`CITATION.cff`](CITATION.cff).
 
 ## Contact
 

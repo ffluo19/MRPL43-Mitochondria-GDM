@@ -1,9 +1,12 @@
 {
-  "title": "Analysis code for MRPL43 in gestational diabetes mellitus",
-  "description": "<p>Analysis code for the study <em>Mechanistic Study of the Mitochondrial-Related Gene MRPL43 in Gestational Diabetes Mellitus: Based on Genetic Evidence and Virtual Gene Perturbation</em>.</p><p>The repository contains workflows for SMR and HEIDI analysis, colocalization, two-sample and reverse Mendelian randomization, PheWAS visualization, single-cell RNA-sequencing annotation, CellChat analysis, AUCell scoring, virtual MRPL43 knockout and overexpression, and GO/KEGG enrichment. Public input data are available from FinnGen R12, IEU OpenGWAS, GEO GSE212309, MitoCarta3.0, and the AstraZeneca PheWAS Portal.</p>",
+  "title": "Genetic epidemiology and single-cell virtual perturbation analysis for MRPL43 in gestational diabetes mellitus",
+  "description": "<p>Analysis code for the code project <strong>Genetic epidemiology and single-cell virtual perturbation analysis for MRPL43 in gestational diabetes mellitus</strong>.</p><p>The repository contains workflows for SMR and HEIDI analysis, colocalization, two-sample and reverse Mendelian randomization, PheWAS visualization, single-cell RNA-sequencing annotation, CellChat analysis, AUCell scoring, virtual MRPL43 knockout and overexpression, and GO/KEGG enrichment. Public input data are available from FinnGen R12, IEU OpenGWAS, GEO GSE212309, MitoCarta3.0, and the AstraZeneca PheWAS Portal.</p>",
   "creators": [
     {
-      "name": "ffluo19"
+      "name": "Luo, Fengfu"
+    },
+    {
+      "name": "He, Dong"
     }
   ],
   "keywords": [
